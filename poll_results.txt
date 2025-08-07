@@ -1,0 +1,17 @@
+Poll: whats better?
+a: 1 votes
+b: 0 votes
+------------------------------
+Poll: huh?
+e: 0 votes
+ee: 0 votes
+eee: 1 votes
+------------------------------
+Poll: ?
+a: 1 votes
+b: 0 votes
+------------------------------
+Poll: ?
+a: 2 votes
+b: 0 votes
+------------------------------
